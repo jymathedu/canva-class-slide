@@ -1,0 +1,4 @@
+interface:
+  display_name: "canva-class-slide"
+  short_description: "교실에서 띄울 Canva 수업 슬라이드와 교사용 발표자 노트 제작"
+  default_prompt: "$canva-class-slide를 사용해 아래 차시의 Canva 수업 슬라이드를 만들어 줘."
